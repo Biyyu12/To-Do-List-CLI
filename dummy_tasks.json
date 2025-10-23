@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Siapkan environment Python",
+    "description": "Install Python 3.10 dan buat virtual environment.",
+    "status": "Selesai",
+    "estimasi_waktu_pengerjaan": 30
+  },
+  {
+    "id": 2,
+    "title": "Buat struktur data tugas",
+    "description": "Tentukan struktur list of dictionaries untuk menyimpan tugas.",
+    "status": "Selesai",
+    "estimasi_waktu_pengerjaan": 60
+  },
+  {
+    "id": 3,
+    "title": "Implementasi fungsi 'Tambah Tugas'",
+    "description": "Buat logika untuk menambahkan data baru ke list.",
+    "status": "Selesai",
+    "estimasi_waktu_pengerjaan": 60
+  },
+  {
+    "id": 5,
+    "title": "Belajar Ngoding",
+    "description": "Melanjutkan pembelajaran coding python",
+    "status": "Belum Selesai",
+    "estimasi_waktu_pengerjaan": 30
+  },
+  {
+    "id": 6,
+    "title": "Belajar IDCamp",
+    "description": "Melanjutkan tugas di IDCamp",
+    "status": "Belum Selesai",
+    "estimasi_waktu_pengerjaan": 60
+  },
+  {
+    "id": 7,
+    "title": "Mau pulang",
+    "description": "Ya pulang lah",
+    "status": "Belum Selesai",
+    "estimasi_waktu_pengerjaan": 20
+  }
+]
